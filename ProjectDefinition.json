@@ -1,89 +1,93 @@
 {
-    "$schema": "http://json-schema.org/schema#",
-    "$id": "http://www.ibm.com/dba/solutions/solution1/BE/ProjectDefinition.json",
-    "title": "bentest",
-    "ba_description": "",
-    "ba_type": "content",
-    "ba_repoPrimaryKey": "BE",
-    "ba_id": "988a1921-f723-4cd9-ade7-70661adf5d76",
-    "ba_expectedDocTypes": 0,
-    "ba_dataDefinitions": [
-        {
-            "$ref": "proj://CDD/DD_2a839988-2831-4483-8b13-9a611621abe7_CustomerNumber.json",
-            "title": "CustomerNumber"
-        },
-        {
-            "$ref": "proj://CDD/DD_28e531eb-a396-4ac5-bd8d-f42f6e701663_TotalAmountDue.json",
-            "title": "TotalAmountDue"
-        },
-        {
-            "$ref": "proj://CDD/DD_ea91fd23-ac6c-40b0-8d7b-ee7149c0fa91_StatementDate.json",
-            "title": "StatementDate"
-        },
-        {
-            "$ref": "proj://CDD/DD_9d2ca53a-d61f-4ccb-9e18-1609765492f7_PreviousBalance.json",
-            "title": "PreviousBalance"
-        },
-        {
-            "$ref": "proj://CDD/DD_58de8866-2f28-42a6-aa45-afb9d20c5ad7_UnpaidBalance.json",
-            "title": "UnpaidBalance"
-        },
-        {
-            "$ref": "proj://CDD/DD_38dcf46d-0af8-4473-8ab6-43c283584484_PaymentReceived.json",
-            "title": "PaymentReceived"
-        },
-        {
-            "$ref": "proj://CDD/DD_af1bf4d2-df48-4265-922c-b447b88d5d3c_DueDate.json",
-            "title": "DueDate"
-        },
-        {
-            "$ref": "proj://CDD/DD_a08f9d47-4f34-4afb-b792-d30acb6fa2fa_StatementNumber.json",
-            "title": "StatementNumber"
-        },
-        {
-            "$ref": "proj://CDD/DD_45384f5f-7a8f-48c7-8bb8-f62e8bdb4eb5_ServiceAddress.json",
-            "title": "ServiceAddress"
-        },
-        {
-            "$ref": "proj://CDD/DD_bcc3816e-9ad7-4181-a9be-196a7bfd6b41_MeterNumber.json",
-            "title": "MeterNumber"
-        },
-        {
-            "$ref": "proj://CDD/DD_3f8ecbb9-6e92-4f47-8e2f-69714d514716_CustomerName.json",
-            "title": "CustomerName"
-        },
-        {
-            "$ref": "proj://CDD/DD_80a080d5-49c9-4306-9fd3-1541de11dc28_AccountNumber.json",
-            "title": "AccountNumber"
-        },
-        {
-            "$ref": "proj://CDD/DD_6433f877-e06f-47df-9550-0b206a4cf18c_UtilityCompanyAddress.json",
-            "title": "UtilityCompanyAddress"
-        },
-        {
-            "$ref": "proj://CDD/DD_be79370d-b0c5-432d-b680-e5b96cc7f41f_UtilityCompanyName.json",
-            "title": "UtilityCompanyName"
-        }
-    ],
-    "ba_contentDefinitions": [
-        {
-            "$ref": "CD_UtilityBill.json",
-            "title": "Utility Bill",
-            "caDocTypeId": "a2827178-33da-403b-aaa8-b0bb3b820959"
-        },
-        {
-            "$ref": "CD_BillOfLading.json",
-            "title": "Bill of Lading",
-            "caDocTypeId": "63842cbd-c858-4a5d-955c-7825edb7da25"
-        },
-        {
-            "$ref": "CD_Invoice.json",
-            "title": "Invoice",
-            "caDocTypeId": "b65d6596-71e0-4def-92e4-fc5e04ff4e66"
-        }
-    ],
-    "ba_caDefinitions": "",
-    "ba_caProjectDescriptor": "979b26e0-2aba-4a8e-8e5b-0f3da0faf32a",
-    "ba_snapshotName": "",
-    "ba_versionId": ""
+  "$schema": "http://json-schema.org/schema#",
+  "$id": "http://www.ibm.com/dba/solutions/solution1/BE/ProjectDefinition.json",
+  "title": "bentest",
+  "ba_description": "",
+  "ba_type": "content",
+  "ba_repoPrimaryKey": "BE",
+  "ba_id": "988a1921-f723-4cd9-ade7-70661adf5d76",
+  "ba_expectedDocTypes": 0,
+  "ba_dataDefinitions": [
+    {
+      "$ref": "proj://CDD/DD_2a839988-2831-4483-8b13-9a611621abe7_CustomerNumber.json",
+      "title": "CustomerNumber"
+    },
+    {
+      "$ref": "proj://CDD/DD_28e531eb-a396-4ac5-bd8d-f42f6e701663_TotalAmountDue.json",
+      "title": "TotalAmountDue"
+    },
+    {
+      "$ref": "proj://CDD/DD_ea91fd23-ac6c-40b0-8d7b-ee7149c0fa91_StatementDate.json",
+      "title": "StatementDate"
+    },
+    {
+      "$ref": "proj://CDD/DD_9d2ca53a-d61f-4ccb-9e18-1609765492f7_PreviousBalance.json",
+      "title": "PreviousBalance"
+    },
+    {
+      "$ref": "proj://CDD/DD_58de8866-2f28-42a6-aa45-afb9d20c5ad7_UnpaidBalance.json",
+      "title": "UnpaidBalance"
+    },
+    {
+      "$ref": "proj://CDD/DD_38dcf46d-0af8-4473-8ab6-43c283584484_PaymentReceived.json",
+      "title": "PaymentReceived"
+    },
+    {
+      "$ref": "proj://CDD/DD_af1bf4d2-df48-4265-922c-b447b88d5d3c_DueDate.json",
+      "title": "DueDate"
+    },
+    {
+      "$ref": "proj://CDD/DD_a08f9d47-4f34-4afb-b792-d30acb6fa2fa_StatementNumber.json",
+      "title": "StatementNumber"
+    },
+    {
+      "$ref": "proj://CDD/DD_45384f5f-7a8f-48c7-8bb8-f62e8bdb4eb5_ServiceAddress.json",
+      "title": "ServiceAddress"
+    },
+    {
+      "$ref": "proj://CDD/DD_bcc3816e-9ad7-4181-a9be-196a7bfd6b41_MeterNumber.json",
+      "title": "MeterNumber"
+    },
+    {
+      "$ref": "proj://CDD/DD_3f8ecbb9-6e92-4f47-8e2f-69714d514716_CustomerName.json",
+      "title": "CustomerName"
+    },
+    {
+      "$ref": "proj://CDD/DD_80a080d5-49c9-4306-9fd3-1541de11dc28_AccountNumber.json",
+      "title": "AccountNumber"
+    },
+    {
+      "$ref": "proj://CDD/DD_6433f877-e06f-47df-9550-0b206a4cf18c_UtilityCompanyAddress.json",
+      "title": "UtilityCompanyAddress"
+    },
+    {
+      "$ref": "proj://CDD/DD_be79370d-b0c5-432d-b680-e5b96cc7f41f_UtilityCompanyName.json",
+      "title": "UtilityCompanyName"
+    }
+  ],
+  "ba_contentDefinitions": [
+    {
+      "$ref": "CD_UtilityBill.json",
+      "title": "Utility Bill",
+      "caDocTypeId": "a2827178-33da-403b-aaa8-b0bb3b820959"
+    },
+    {
+      "$ref": "CD_BillOfLading.json",
+      "title": "Bill of Lading",
+      "caDocTypeId": "63842cbd-c858-4a5d-955c-7825edb7da25"
+    },
+    {
+      "$ref": "CD_Invoice.json",
+      "title": "Invoice",
+      "caDocTypeId": "b65d6596-71e0-4def-92e4-fc5e04ff4e66"
+    }
+  ],
+  "ba_caDefinitions": "caDefinitions.json",
+  "ba_caProjectDescriptor": "979b26e0-2aba-4a8e-8e5b-0f3da0faf32a",
+  "ba_snapshotName": "v1-2026-12-04-1644",
+  "ba_versionId": "423cfaf4-448b-4438-8c1b-54a1fe30c30b",
+  "ba_caMLModel": "MLmodel.zip",
+  "ba_versionNotes": "",
+  "ba_caClassificationModelTrainingId": "a10671a1-272d-4f0e-85cb-7d8f081ac094",
+  "ba_caDataExtractionModelTrainingId": "bb274d67-e41e-419d-a61d-4641445994bc"
 }
