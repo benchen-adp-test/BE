@@ -89,5 +89,8 @@
   "ba_caMLModel": "MLmodel.zip",
   "ba_versionNotes": "",
   "ba_caClassificationModelTrainingId": "a10671a1-272d-4f0e-85cb-7d8f081ac094",
-  "ba_caDataExtractionModelTrainingId": "bb274d67-e41e-419d-a61d-4641445994bc"
+  "ba_caDataExtractionModelTrainingId": "bb274d67-e41e-419d-a61d-4641445994bc",
+  "ba_caDeployedClassificationModelTrainingId": "a10671a1-272d-4f0e-85cb-7d8f081ac094",
+  "ba_caDeployedDataExtractionModelTrainingId": "bb274d67-e41e-419d-a61d-4641445994bc",
+  "ba_deploy_repo_id": "DEVOS1"
 }
