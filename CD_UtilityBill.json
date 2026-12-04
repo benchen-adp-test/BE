@@ -1,0 +1,253 @@
+{
+    "$schema": "http://json-schema.org/schema#",
+    "$id": "http://www.ibm.com/dba/projects/BE/CD_UtilityBill.json",
+    "title": "BE Document Type Definitions",
+    "lastUpdatDate": "",
+    "lastUpdate": "",
+    "comment": "This is a Doc Type Definition showing some different property types",
+    "baForDeployment": true,
+    "definitions": {
+        "UtilityBill": {
+            "$id": "#UtilityBill",
+            "title": "Utility Bill",
+            "allOf": [
+                {
+                    "$ref": "http://www.ibm.com/dba/schemas/#systemDocument"
+                },
+                {
+                    "type": "object",
+                    "description": "This is an example of a document type for Utility bills.",
+                    "baclass": {
+                        "caDocTypeId": "a2827178-33da-403b-aaa8-b0bb3b820959",
+                        "defaultRetentionPeriod": "None",
+                        "retentionPeriodUnits": ""
+                    },
+                    "properties": {
+                        "CustomerNumber": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_2a839988-2831-4483-8b13-9a611621abe7_CustomerNumber.json#CustomerNumber"
+                                },
+                                {
+                                    "caKeyClassName": "CustomerNumber",
+                                    "caKeyClassId": "d49f6fdf-dc2d-4465-b4fc-cabafa1d8273",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "TotalAmountDue": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_28e531eb-a396-4ac5-bd8d-f42f6e701663_TotalAmountDue.json#TotalAmountDue"
+                                },
+                                {
+                                    "caKeyClassName": "TotalAmountDue",
+                                    "caKeyClassId": "d95059f6-2ff6-4223-b387-c79f19145ca3",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "number"
+                                    ]
+                                }
+                            ]
+                        },
+                        "StatementDate": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_ea91fd23-ac6c-40b0-8d7b-ee7149c0fa91_StatementDate.json#StatementDate"
+                                },
+                                {
+                                    "caKeyClassName": "StatementDate",
+                                    "caKeyClassId": "805032b6-bee4-4cc6-9ac9-bae6fa2e9df8",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "PreviousBalance": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_9d2ca53a-d61f-4ccb-9e18-1609765492f7_PreviousBalance.json#PreviousBalance"
+                                },
+                                {
+                                    "caKeyClassName": "PreviousBalance",
+                                    "caKeyClassId": "e428faf9-07bc-4b85-a432-ce905cf50ecd",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "UnpaidBalance": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_58de8866-2f28-42a6-aa45-afb9d20c5ad7_UnpaidBalance.json#UnpaidBalance"
+                                },
+                                {
+                                    "caKeyClassName": "UnpaidBalance",
+                                    "caKeyClassId": "ab76ca16-0adb-44ca-9bf7-80ad5618fc85",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "PaymentReceived": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_38dcf46d-0af8-4473-8ab6-43c283584484_PaymentReceived.json#PaymentReceived"
+                                },
+                                {
+                                    "caKeyClassName": "PaymentReceived",
+                                    "caKeyClassId": "bcee45e2-4a87-46f6-b69f-b5e1b11f3853",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "number",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "DueDate": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_af1bf4d2-df48-4265-922c-b447b88d5d3c_DueDate.json#DueDate"
+                                },
+                                {
+                                    "caKeyClassName": "DueDate",
+                                    "caKeyClassId": "f442c86c-2421-4361-95e7-8e4eaced20dd",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "StatementNumber": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_a08f9d47-4f34-4afb-b792-d30acb6fa2fa_StatementNumber.json#StatementNumber"
+                                },
+                                {
+                                    "caKeyClassName": "StatementNumber",
+                                    "caKeyClassId": "ae3142f0-f6be-4d34-952e-ab5db80362c2",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "ServiceAddress": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_45384f5f-7a8f-48c7-8bb8-f62e8bdb4eb5_ServiceAddress.json#ServiceAddress"
+                                },
+                                {
+                                    "caKeyClassName": "ServiceAddress",
+                                    "caKeyClassId": "803fb1f0-968a-45c6-8329-ab15f7a48d5b",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "Meternumber": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_bcc3816e-9ad7-4181-a9be-196a7bfd6b41_MeterNumber.json#MeterNumber"
+                                },
+                                {
+                                    "caKeyClassName": "Meternumber",
+                                    "caKeyClassId": "677d80f5-ea46-42c4-be60-0ac2bc2be4e6",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "CustomerName": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_3f8ecbb9-6e92-4f47-8e2f-69714d514716_CustomerName.json#CustomerName"
+                                },
+                                {
+                                    "caKeyClassName": "CustomerName",
+                                    "caKeyClassId": "90df5c15-2a57-400b-9811-3c6a26bec46b",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "AccountNumber": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_80a080d5-49c9-4306-9fd3-1541de11dc28_AccountNumber.json#AccountNumber"
+                                },
+                                {
+                                    "caKeyClassName": "AccountNumber",
+                                    "caKeyClassId": "7209c9ba-9ed0-4c89-aa25-60dea4fc00f1",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string"
+                                    ]
+                                }
+                            ]
+                        },
+                        "UtilityCompanyAddress": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_6433f877-e06f-47df-9550-0b206a4cf18c_UtilityCompanyAddress.json#UtilityCompanyAddress"
+                                },
+                                {
+                                    "caKeyClassName": "UtilityCompanyAddress",
+                                    "caKeyClassId": "7efbeb56-6f6b-4806-9ed4-abc5c9961616",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        },
+                        "UtilityCompanyName": {
+                            "allOf": [
+                                {
+                                    "$ref": "proj://CDD/DD_be79370d-b0c5-432d-b680-e5b96cc7f41f_UtilityCompanyName.json#UtilityCompanyName"
+                                },
+                                {
+                                    "caKeyClassName": "UtilityCompanyName",
+                                    "caKeyClassId": "803f7219-7527-4660-a659-170935e67080",
+                                    "caValueType": "text",
+                                    "type": [
+                                        "string",
+                                        "null"
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}
